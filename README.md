@@ -70,4 +70,4 @@ Used the Code0 VS Code Extension (frigga.code0) during development to accelerate
 - API base URL is configured for local development (http://localhost:5000)
 
 ## Screenshots
-Add your dashboard screenshot here (e.g., ![QuoteDesk Dashboard](./screenshot.png))
+Add your dashboard screenshot here (e.g., ![QuoteDesk Dashboard](./Screenshot.png))
